@@ -1,1 +1,1 @@
-My first Github repository
+Github synchronization example
